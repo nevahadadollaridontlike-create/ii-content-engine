@@ -44,6 +44,7 @@
     "docker:tiktok:evening": "docker compose run --rm --no-deps autopost node code/posting/run-tiktok-slot.js evening"
   },
   "dependencies": {
+    "@zernio/node": "^0.4.520",
     "axios": "^1.13.4",
     "dotenv": "^16.4.5",
     "playwright": "^1.58.0",
